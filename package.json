@@ -1,0 +1,13 @@
+{
+  "name": "testtrust-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A tiny project demonstrating testtrust catching test-gaming on a pull request.",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.0"
+  }
+}
